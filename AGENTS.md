@@ -1,6 +1,6 @@
 # Agent Orchestration — Cycle Point
 
-> Powered by [agent-orchestrator-kit](https://github.com/makshc2/agent-orchestrator-kit) v0.18.1
+> Powered by [agent-orchestrator-kit](https://github.com/makshc2/agent-orchestrator-kit) v0.25.0
 
 Spec-driven OpenSpec pipeline. Each phase is a **separate chat**. Delegation is differentiated (lean model): explore/design/propose/review spawn a mandatory specialist; **apply is parent-driven** — the parent implements from `tasks.md` + `apply-notes.md`, subagents are optional (≥ 2 independent tasks or explicit request; `design-implementer` for design-brief/Figma); **archive is a CLI** run from a terminal or opted-in CI (`npx agent-orchestrator-kit archive <name> --sync`; `/opsx:archive` is the fallback), no subagent.
 
